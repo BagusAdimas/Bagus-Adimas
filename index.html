@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List Interaktif</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>📝 To-Do List</h1>
+        <p class="subtitle">Kelola tugas Anda dengan mudah</p>
+      </header>
+
+      <section class="input-section">
+        <form id="todoForm">
+          <div class="input-group">
+            <input
+              type="text"
+              id="taskInput"
+              placeholder="Tambahkan tugas baru..."
+              autocomplete="off"
+            />
+            <button type="submit" id="addBtn">Tambah</button>
+          </div>
+          <p class="error-message" id="errorMsg">Input tidak boleh kosong!</p>
+        </form>
+      </section>
+
+      <section class="stats">
+        <div class="stat-item">
+          <div class="stat-number" id="totalTasks">0</div>
+          <div class="stat-label">Total Tugas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="activeTasks">0</div>
+          <div class="stat-label">Aktif</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="completedTasks">0</div>
+          <div class="stat-label">Selesai</div>
+        </div>
+      </section>
+
+      <section class="list-section">
+        <ul class="todo-list" id="todoList">
+          <div class="empty-state">
+            <div class="empty-state-icon">✨</div>
+            <p class="empty-state-text">
+              Belum ada tugas. Mulai tambahkan tugas baru!
+            </p>
+          </div>
+        </ul>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
